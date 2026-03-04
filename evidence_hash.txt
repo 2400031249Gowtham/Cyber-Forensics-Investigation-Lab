@@ -1,0 +1,7 @@
+Evidence File: tempfile2.txt
+
+SHA256:
+4c52be58cf7c413bbf2522e7bf4ac7a55972fe3426f70bf4e20d29eef11ed0c3
+
+MD5 (example):
+3FEA9C88AE64285FC9B27187848EAE8A
